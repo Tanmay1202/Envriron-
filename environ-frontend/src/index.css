@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  }
+
+  body {
+    @apply min-h-screen bg-desert-100 transition-colors duration-500;
+  }
+
+  /* Points-based color transitions */
+  .points-0 { @apply bg-desert-100; }
+  .points-100 { @apply bg-desert-200; }
+  .points-200 { @apply bg-desert-300; }
+  .points-300 { @apply bg-desert-400; }
+  .points-400 { @apply bg-desert-500; }
+  .points-500 { @apply bg-desert-600; }
+  .points-600 { @apply bg-desert-700; }
+  .points-700 { @apply bg-desert-800; }
+  .points-800 { @apply bg-desert-900; }
+  .points-900 { @apply bg-oasis-700; }
+  .points-1000 { @apply bg-oasis-600; }
+  .points-1100 { @apply bg-oasis-500; }
+  .points-1200 { @apply bg-oasis-400; }
+  .points-1300 { @apply bg-oasis-300; }
+  .points-1400 { @apply bg-oasis-200; }
+  .points-1500 { @apply bg-oasis-100; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 py-2 bg-gradient-to-r from-desert-500 to-oasis-500 text-white font-medium rounded-md hover:opacity-90 transition-opacity;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-2 border border-desert-200 rounded-md focus:outline-none focus:border-oasis-400;
+  }
+  
+  .card {
+    @apply bg-white/80 backdrop-blur-sm rounded-lg shadow-lg p-6 border border-desert-200;
+  }
+  
+  .heading {
+    @apply text-2xl font-bold text-desert-900;
+  }
+  
+  .subheading {
+    @apply text-lg text-desert-700;
+  }
+}
